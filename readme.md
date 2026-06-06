@@ -2,9 +2,11 @@
 
 A terminal AI agent built during Super30.
 
-Started as a class assignment to build a CLI agent. The original version was ~120 lines with a single tool: `bash`.
+Started as a class assignment to build a CLI agent. The master version was ~120 lines with a single tool: `bash`.
 
-The current version includes:
+Vibe branch version was done by repeatedly prompting this master agent and using its own outputs as a starting point for the next iteration.
+
+The vibe branch version includes:
 
 - TUI interface
 - Multiple model providers
@@ -12,9 +14,10 @@ The current version includes:
 - Tool calling
 - Provider/model management
 
+
 ## Run
 
 ```bash
 bun install
-bun cli.ts
+bun run start
 ```
