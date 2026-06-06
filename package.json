@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "start": "bun cli.ts --help"
+  },
   "dependencies": {
     "@google/genai": "^2.8.0",
     "@types/commander": "^2.12.5",
